@@ -1,0 +1,2 @@
+- Neue Versionen meldet Konverto jetzt selbst und installiert sie auf Wunsch direkt
+- „Nach Updates suchen“ in den Einstellungen unter „Über Konverto“

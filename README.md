@@ -6,7 +6,7 @@ Fertige Android-Apps zum Installieren.
 | App | Was sie macht | Version | Laden |
 |---|---|---|---|
 | **BG Studio** | Hintergrund entfernen und Fotos bearbeiten | [2.2.0](https://github.com/Marflux/App-Releases/releases/tag/remove-bg-v2.2.0) | [APK (73 MB)](https://github.com/Marflux/App-Releases/releases/download/remove-bg-v2.2.0/BGStudio-2.2.0.apk) |
-| **Konverto** | Dateien umwandeln, komprimieren und bearbeiten | kommt noch | |
+| **Konverto** | Dateien umwandeln, komprimieren und bearbeiten | [1.6.0](https://github.com/Marflux/App-Releases/releases/tag/konverto-v1.6.0) | [APK (111 MB)](https://github.com/Marflux/App-Releases/releases/download/konverto-v1.6.0/Konverto-1.6.0.apk) |
 | **Loadify** | Videos, Bilder und Musik aus Social Media laden | [1.1.0](https://github.com/Marflux/App-Releases/releases/tag/loadify-v1.1.0) | [APK (104 MB)](https://github.com/Marflux/App-Releases/releases/download/loadify-v1.1.0/Loadify-1.1.0.apk) |
 | **Lyra** | Live-Lyrics für Handy und Android Auto | [1.24.0](https://github.com/Marflux/App-Releases/releases/tag/lyra-v1.24.0) | [APK (1 MB)](https://github.com/Marflux/App-Releases/releases/download/lyra-v1.24.0/Lyra-1.24.0.apk) |
 | **Omni Keyboard** | Handy als Tastatur und Maus für den PC | [2.3.0](https://github.com/Marflux/App-Releases/releases/tag/omni-keyboard-v2.3.0) | [APK (12 MB)](https://github.com/Marflux/App-Releases/releases/download/omni-keyboard-v2.3.0/OmniKeyboard-2.3.0.apk) |

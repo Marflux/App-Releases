@@ -1,0 +1,13 @@
+{
+  "tag_name": "konverto-v1.6.0",
+  "version_code": 3680085,
+  "body": "- Neue Versionen meldet Konverto jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ in den Einstellungen unter „Über Konverto“",
+  "assets": [
+    {
+      "name": "Konverto-1.6.0.apk",
+      "size": 111341216,
+      "digest": "sha256:c0beb86e76fde5130c3e121dab0c35ab1d707ccc96d17068cf95558ce19a9ae4",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/konverto-v1.6.0/Konverto-1.6.0.apk"
+    }
+  ]
+}

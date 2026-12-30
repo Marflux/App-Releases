@@ -1,0 +1,2 @@
+- Neue Versionen meldet ReTag jetzt selbst und installiert sie auf Wunsch direkt
+- „Nach Updates suchen“ im Menü oben rechts

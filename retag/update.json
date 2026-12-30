@@ -1,0 +1,13 @@
+{
+  "tag_name": "retag-v1.6",
+  "version_code": 7,
+  "body": "- Neue Versionen meldet ReTag jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ im Menü oben rechts",
+  "assets": [
+    {
+      "name": "ReTag-1.6.apk",
+      "size": 2142912,
+      "digest": "sha256:f73b5e191e2d03d89322614f10cfe45b8b538396a25d888e89c94b639c816109",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/retag-v1.6/ReTag-1.6.apk"
+    }
+  ]
+}

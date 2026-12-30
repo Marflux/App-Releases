@@ -1,0 +1,2 @@
+- Neue Versionen meldet BG Studio jetzt selbst und installiert sie auf Wunsch direkt
+- „Nach Updates suchen“ im Menü oben rechts

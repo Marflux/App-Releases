@@ -1,0 +1,13 @@
+{
+  "tag_name": "remove-bg-v2.2.0",
+  "version_code": 7,
+  "body": "- Neue Versionen meldet BG Studio jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ im Menü oben rechts",
+  "assets": [
+    {
+      "name": "BGStudio-2.2.0.apk",
+      "size": 73033083,
+      "digest": "sha256:c8a2aa8104667db8b757c317556f32eebfc610f22ca6a087fe17b7f296b1bc28",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/remove-bg-v2.2.0/BGStudio-2.2.0.apk"
+    }
+  ]
+}

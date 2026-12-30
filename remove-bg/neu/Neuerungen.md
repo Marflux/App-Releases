@@ -1,11 +1,4 @@
-- Bedienung überarbeitet: übersichtlicher und flüssiger, dazu eine eigene Ansicht für Tablets im Hoch- und Querformat
-- Lupe beim Malen und Radieren, der Smart-Radierer zielt erst und löscht dann
-- „BG entfernen“: Objekt antippen und behalten oder wegnehmen
-- Anpassen und Filter wirken auf Wunsch nur auf das Motiv oder nur auf den Hintergrund
-- „Kabel weg“ entfernt eine ganze Linie, „Automatisch gerade“ richtet das Foto aus
-- Vorher und Nachher mit einer Linie zum Ziehen vergleichen
-- „Auto“ lässt sich stärker oder schwächer einstellen, Werte kann man als Zahl eintippen
-- Collage: mehr Aufteilungen, Trennlinien lassen sich verschieben
-- Zeichnen: Striche werden geglättet, Stiftdruck zählt, die aufgelegte Hand stört nicht mehr
-- Formate wie „Story“ füllen leere Ränder unscharf auf
-- Behoben: Gerade richten, Aufhellen und Abdunkeln, schwarzer Balken auf falschen Bereichen und viele Kleinigkeiten
+- Mehrere Objekte behalten: In „BG entfernen“ auf „Objekt tippen“, alles antippen, was bleiben soll, dann „Hintergrund entfernen“
+- Eine Auswahl aus „Objekt“ gilt jetzt auch in „BG entfernen“
+- Schon Entferntes ist beim Antippen blass zu sehen und lässt sich zurückholen
+- Ein Tipp nimmt das ganze Objekt, auf Wunsch nur das angetippte Teil

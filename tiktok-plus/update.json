@@ -1,0 +1,13 @@
+{
+  "tag_name": "tiktok-plus-v5.12",
+  "version_code": 84,
+  "body": "- Updates now come from the new common repository of all apps. Nothing else has changed.",
+  "assets": [
+    {
+      "name": "TikTokPlus-5.12.apk",
+      "size": 804150,
+      "digest": "sha256:a116f04cff23c2e8a53f57f1ca55a25b777b25324d26ad31d8dff50fee4343c0",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/tiktok-plus-v5.12/TikTokPlus-5.12.apk"
+    }
+  ]
+}

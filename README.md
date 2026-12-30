@@ -9,7 +9,7 @@ Fertige Android-Apps zum Installieren.
 | **Konverto** | Dateien umwandeln, komprimieren und bearbeiten | kommt noch | |
 | **Loadify** | Videos, Bilder und Musik aus Social Media laden | kommt noch | |
 | **Lyra** | Live-Lyrics für Handy und Android Auto | [1.24.0](https://github.com/Marflux/App-Releases/releases/tag/lyra-v1.24.0) | [APK (1 MB)](https://github.com/Marflux/App-Releases/releases/download/lyra-v1.24.0/Lyra-1.24.0.apk) |
-| **Omni Keyboard** | Handy als Tastatur und Maus für den PC | kommt noch | |
+| **Omni Keyboard** | Handy als Tastatur und Maus für den PC | [2.3.0](https://github.com/Marflux/App-Releases/releases/tag/omni-keyboard-v2.3.0) | [APK (12 MB)](https://github.com/Marflux/App-Releases/releases/download/omni-keyboard-v2.3.0/OmniKeyboard-2.3.0.apk) |
 | **ReTag** | Musik-Tags und Cover bearbeiten | [1.6](https://github.com/Marflux/App-Releases/releases/tag/retag-v1.6) | [APK (2 MB)](https://github.com/Marflux/App-Releases/releases/download/retag-v1.6/ReTag-1.6.apk) |
 | **Sticker Maker** | Sticker für WhatsApp machen | kommt noch | |
 <!-- ende -->

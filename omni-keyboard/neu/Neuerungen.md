@@ -1,0 +1,2 @@
+- Neue Versionen meldet Omni Keyboard jetzt selbst und installiert sie auf Wunsch direkt
+- „Nach Updates suchen“ in den Einstellungen ganz unten

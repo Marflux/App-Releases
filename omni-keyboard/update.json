@@ -1,0 +1,13 @@
+{
+  "tag_name": "omni-keyboard-v2.3.0",
+  "version_code": 6,
+  "body": "- Neue Versionen meldet Omni Keyboard jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ in den Einstellungen ganz unten",
+  "assets": [
+    {
+      "name": "OmniKeyboard-2.3.0.apk",
+      "size": 11835891,
+      "digest": "sha256:7d63206640ce711524b298a1d5a9f05966ef455d2bce2c4bcfc24ce235f7d6fd",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/omni-keyboard-v2.3.0/OmniKeyboard-2.3.0.apk"
+    }
+  ]
+}

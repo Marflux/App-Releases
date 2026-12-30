@@ -15,7 +15,7 @@ Fertige Android-Apps zum Installieren.
 | **Sticker Maker** | Sticker für WhatsApp machen | [1.3](https://github.com/Marflux/App-Releases/releases/tag/wa-stickermaker-v1.3) | [APK (37 MB)](https://github.com/Marflux/App-Releases/releases/download/wa-stickermaker-v1.3/StickerMaker-1.3.apk) |
 | **TikTok Plus** | Zusatzfunktionen für TikTok | [5.12](https://github.com/Marflux/App-Releases/releases/tag/tiktok-plus-v5.12) | [APK (1 MB)](https://github.com/Marflux/App-Releases/releases/download/tiktok-plus-v5.12/TikTokPlus-5.12.apk) |
 | **Virtual Phone** | Virtuelle Android-Handys auf dem Handy | [1.6](https://github.com/Marflux/App-Releases/releases/tag/virtual-phone-v1.6) | [APK (43 MB)](https://github.com/Marflux/App-Releases/releases/download/virtual-phone-v1.6/VirtualPhone-1.6.apk) |
-| **Zwilly** | Apps doppelt nutzen | kommt noch | |
+| **Zwilly** | Apps doppelt nutzen | [1.13](https://github.com/Marflux/App-Releases/releases/tag/zwilly-v1.13) | [APK (6 MB)](https://github.com/Marflux/App-Releases/releases/download/zwilly-v1.13/Zwilly-1.13.apk) |
 <!-- ende -->
 
 **Installieren:** APK laden, öffnen und „Installation aus dieser Quelle“ erlauben. Neue Versionen meldet jede App danach selbst.

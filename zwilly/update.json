@@ -1,0 +1,13 @@
+{
+  "tag_name": "zwilly-v1.13",
+  "version_code": 33,
+  "body": "- Updates kommen jetzt aus dem neuen gemeinsamen Repo aller Apps, sonst ist alles gleich",
+  "assets": [
+    {
+      "name": "Zwilly-1.13.apk",
+      "size": 5793226,
+      "digest": "sha256:bc4eb796c4e7ebc0fecba4e52127d281e84198832a4dac6a1392aa4ee86cb987",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/zwilly-v1.13/Zwilly-1.13.apk"
+    }
+  ]
+}

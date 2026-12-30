@@ -38,8 +38,10 @@ jobs:
             git fetch -q origin main
             git checkout -q -f -B eintragen origin/main
             mkdir -p "$app/neu"; cp "$RUNNER_TEMP/neu/Neuerungen.md" "$app/neu/"
+            # Was eine App sonst noch hier braucht (Kiki TV: unterschriebene Update-Datei und Skripte, TikTok Plus: version.txt).
+            if [ -d "$RUNNER_TEMP/neu/dazu" ]; then cp -r "$RUNNER_TEMP/neu/dazu/." "$app/"; fi
             python3 .github/liste.py "$app" "$version" "$code" "$apk"
-            git add "$app/update.json" "$app/neu/Neuerungen.md" README.md
+            git add "$app" README.md
             git commit -q -m "$NAME $version"
             if git push -q origin HEAD:main; then break; fi
             [ "$try" -lt 5 ] || { echo "::error::update.json ließ sich nicht eintragen."; exit 1; }

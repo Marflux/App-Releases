@@ -6,12 +6,16 @@ Fertige Android-Apps zum Installieren.
 | App | Was sie macht | Version | Laden |
 |---|---|---|---|
 | **BG Studio** | Hintergrund entfernen und Fotos bearbeiten | [2.2.0](https://github.com/Marflux/App-Releases/releases/tag/remove-bg-v2.2.0) | [APK (73 MB)](https://github.com/Marflux/App-Releases/releases/download/remove-bg-v2.2.0/BGStudio-2.2.0.apk) |
+| **Kiki TV** | Fernsehen auf Handy und Android TV | kommt noch | |
 | **Konverto** | Dateien umwandeln, komprimieren und bearbeiten | [1.6.0](https://github.com/Marflux/App-Releases/releases/tag/konverto-v1.6.0) | [APK (111 MB)](https://github.com/Marflux/App-Releases/releases/download/konverto-v1.6.0/Konverto-1.6.0.apk) |
 | **Loadify** | Videos, Bilder und Musik aus Social Media laden | [1.1.0](https://github.com/Marflux/App-Releases/releases/tag/loadify-v1.1.0) | [APK (104 MB)](https://github.com/Marflux/App-Releases/releases/download/loadify-v1.1.0/Loadify-1.1.0.apk) |
 | **Lyra** | Live-Lyrics für Handy und Android Auto | [1.24.0](https://github.com/Marflux/App-Releases/releases/tag/lyra-v1.24.0) | [APK (1 MB)](https://github.com/Marflux/App-Releases/releases/download/lyra-v1.24.0/Lyra-1.24.0.apk) |
 | **Omni Keyboard** | Handy als Tastatur und Maus für den PC | [2.3.0](https://github.com/Marflux/App-Releases/releases/tag/omni-keyboard-v2.3.0) | [APK (12 MB)](https://github.com/Marflux/App-Releases/releases/download/omni-keyboard-v2.3.0/OmniKeyboard-2.3.0.apk) |
 | **ReTag** | Musik-Tags und Cover bearbeiten | [1.6](https://github.com/Marflux/App-Releases/releases/tag/retag-v1.6) | [APK (2 MB)](https://github.com/Marflux/App-Releases/releases/download/retag-v1.6/ReTag-1.6.apk) |
 | **Sticker Maker** | Sticker für WhatsApp machen | [1.3](https://github.com/Marflux/App-Releases/releases/tag/wa-stickermaker-v1.3) | [APK (37 MB)](https://github.com/Marflux/App-Releases/releases/download/wa-stickermaker-v1.3/StickerMaker-1.3.apk) |
+| **TikTok Plus** | Zusatzfunktionen für TikTok | kommt noch | |
+| **Virtual Phone** | Virtuelle Android-Handys auf dem Handy | kommt noch | |
+| **Zwilly** | Apps doppelt nutzen | kommt noch | |
 <!-- ende -->
 
 **Installieren:** APK laden, öffnen und „Installation aus dieser Quelle“ erlauben. Neue Versionen meldet jede App danach selbst.

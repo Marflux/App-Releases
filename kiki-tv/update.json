@@ -1,0 +1,13 @@
+{
+  "tag_name": "kiki-tv-v1.7.3",
+  "version_code": 17,
+  "body": "Updates kommen jetzt aus dem neuen gemeinsamen Repo. Sonst ist alles gleich.",
+  "assets": [
+    {
+      "name": "KikiTV-1.7.3.apk",
+      "size": 15756876,
+      "digest": "sha256:45fa47e70effb86079cf8f8d6074c41313c363b561741fc8950e2dbaee8069bc",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/kiki-tv-v1.7.3/KikiTV-1.7.3.apk"
+    }
+  ]
+}

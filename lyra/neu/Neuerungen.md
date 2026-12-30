@@ -1,0 +1,3 @@
+- Neue Versionen meldet Lyra jetzt selbst und installiert sie auf Wunsch direkt
+- „Nach Updates suchen“ unten in den Einstellungen
+- Die Extra-App „Lyra Vollbild“ gibt es nicht mehr

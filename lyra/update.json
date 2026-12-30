@@ -1,0 +1,13 @@
+{
+  "tag_name": "lyra-v1.24.0",
+  "version_code": 29,
+  "body": "- Neue Versionen meldet Lyra jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ unten in den Einstellungen\n- Die Extra-App „Lyra Vollbild“ gibt es nicht mehr",
+  "assets": [
+    {
+      "name": "Lyra-1.24.0.apk",
+      "size": 1478156,
+      "digest": "sha256:86048ba175cac18e46d19829d9410450521afdcd74c6dadcd9c76003ac3cdd72",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/lyra-v1.24.0/Lyra-1.24.0.apk"
+    }
+  ]
+}

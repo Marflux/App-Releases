@@ -1,0 +1,13 @@
+{
+  "tag_name": "loadify-v1.1.0",
+  "version_code": 3680087,
+  "body": "- Neue Versionen meldet Loadify jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ in den Einstellungen ganz unten",
+  "assets": [
+    {
+      "name": "Loadify-1.1.0.apk",
+      "size": 103730344,
+      "digest": "sha256:436e0ca0b7bb67f8bdde18d3911c30433d3caa605cfacd27cad6f7e6b9bbf398",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/loadify-v1.1.0/Loadify-1.1.0.apk"
+    }
+  ]
+}

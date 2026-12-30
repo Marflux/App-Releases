@@ -1,2 +1,11 @@
-- Neue Versionen meldet BG Studio jetzt selbst und installiert sie auf Wunsch direkt
-- „Nach Updates suchen“ im Menü oben rechts
+- Bedienung überarbeitet: übersichtlicher und flüssiger, dazu eine eigene Ansicht für Tablets im Hoch- und Querformat
+- Lupe beim Malen und Radieren, der Smart-Radierer zielt erst und löscht dann
+- „BG entfernen“: Objekt antippen und behalten oder wegnehmen
+- Anpassen und Filter wirken auf Wunsch nur auf das Motiv oder nur auf den Hintergrund
+- „Kabel weg“ entfernt eine ganze Linie, „Automatisch gerade“ richtet das Foto aus
+- Vorher und Nachher mit einer Linie zum Ziehen vergleichen
+- „Auto“ lässt sich stärker oder schwächer einstellen, Werte kann man als Zahl eintippen
+- Collage: mehr Aufteilungen, Trennlinien lassen sich verschieben
+- Zeichnen: Striche werden geglättet, Stiftdruck zählt, die aufgelegte Hand stört nicht mehr
+- Formate wie „Story“ füllen leere Ränder unscharf auf
+- Behoben: Gerade richten, Aufhellen und Abdunkeln, schwarzer Balken auf falschen Bereichen und viele Kleinigkeiten

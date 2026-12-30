@@ -1,13 +1,13 @@
 {
-  "tag_name": "remove-bg-v2.2.0",
-  "version_code": 7,
-  "body": "- Neue Versionen meldet BG Studio jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ im Menü oben rechts",
+  "tag_name": "remove-bg-v2.6.0",
+  "version_code": 11,
+  "body": "- Bedienung überarbeitet: übersichtlicher und flüssiger, dazu eine eigene Ansicht für Tablets im Hoch- und Querformat\n- Lupe beim Malen und Radieren, der Smart-Radierer zielt erst und löscht dann\n- „BG entfernen“: Objekt antippen und behalten oder wegnehmen\n- Anpassen und Filter wirken auf Wunsch nur auf das Motiv oder nur auf den Hintergrund\n- „Kabel weg“ entfernt eine ganze Linie, „Automatisch gerade“ richtet das Foto aus\n- Vorher und Nachher mit einer Linie zum Ziehen vergleichen\n- „Auto“ lässt sich stärker oder schwächer einstellen, Werte kann man als Zahl eintippen\n- Collage: mehr Aufteilungen, Trennlinien lassen sich verschieben\n- Zeichnen: Striche werden geglättet, Stiftdruck zählt, die aufgelegte Hand stört nicht mehr\n- Formate wie „Story“ füllen leere Ränder unscharf auf\n- Behoben: Gerade richten, Aufhellen und Abdunkeln, schwarzer Balken auf falschen Bereichen und viele Kleinigkeiten",
   "assets": [
     {
-      "name": "BGStudio-2.2.0.apk",
-      "size": 73033083,
-      "digest": "sha256:c8a2aa8104667db8b757c317556f32eebfc610f22ca6a087fe17b7f296b1bc28",
-      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/remove-bg-v2.2.0/BGStudio-2.2.0.apk"
+      "name": "BGStudio-2.6.0.apk",
+      "size": 73052708,
+      "digest": "sha256:c66e256b0f448032596cf0b0ba18bb595d4f61b5d738819bc878ea24f9928a52",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/remove-bg-v2.6.0/BGStudio-2.6.0.apk"
     }
   ]
 }

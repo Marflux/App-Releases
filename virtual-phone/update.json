@@ -1,0 +1,13 @@
+{
+  "tag_name": "virtual-phone-v1.6",
+  "version_code": 33,
+  "body": "- Updates kommen jetzt aus dem neuen gemeinsamen Repo aller Apps, sonst ist alles gleich",
+  "assets": [
+    {
+      "name": "VirtualPhone-1.6.apk",
+      "size": 42718982,
+      "digest": "sha256:1c49da753a8133ae36aa3d80835d8b9c7d687d69a66317e63b5e7cfbabc69ef8",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/virtual-phone-v1.6/VirtualPhone-1.6.apk"
+    }
+  ]
+}

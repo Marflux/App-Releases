@@ -14,7 +14,7 @@ Fertige Android-Apps zum Installieren.
 | **ReTag** | Musik-Tags und Cover bearbeiten | [1.6](https://github.com/Marflux/App-Releases/releases/tag/retag-v1.6) | [APK (2 MB)](https://github.com/Marflux/App-Releases/releases/download/retag-v1.6/ReTag-1.6.apk) |
 | **Sticker Maker** | Sticker für WhatsApp machen | [1.3](https://github.com/Marflux/App-Releases/releases/tag/wa-stickermaker-v1.3) | [APK (37 MB)](https://github.com/Marflux/App-Releases/releases/download/wa-stickermaker-v1.3/StickerMaker-1.3.apk) |
 | **TikTok Plus** | Zusatzfunktionen für TikTok | [5.12](https://github.com/Marflux/App-Releases/releases/tag/tiktok-plus-v5.12) | [APK (1 MB)](https://github.com/Marflux/App-Releases/releases/download/tiktok-plus-v5.12/TikTokPlus-5.12.apk) |
-| **Virtual Phone** | Virtuelle Android-Handys auf dem Handy | kommt noch | |
+| **Virtual Phone** | Virtuelle Android-Handys auf dem Handy | [1.6](https://github.com/Marflux/App-Releases/releases/tag/virtual-phone-v1.6) | [APK (43 MB)](https://github.com/Marflux/App-Releases/releases/download/virtual-phone-v1.6/VirtualPhone-1.6.apk) |
 | **Zwilly** | Apps doppelt nutzen | kommt noch | |
 <!-- ende -->
 

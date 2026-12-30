@@ -1,0 +1,49 @@
+# Macht aus einer neuen APK ein Release. Startet, sobald tools/release.sh einer App den Branch neu/<app> hochlädt.
+name: Veröffentlichen
+on:
+  push:
+    branches: ["neu/*"]
+permissions:
+  contents: write
+concurrency: ${{ github.ref }}
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          app=${GITHUB_REF_NAME#neu/}
+          out=$RUNNER_TEMP/apk
+          git fetch -q origin main
+          # Geprüft wird gegen das, was gerade öffentlich ist.
+          if git cat-file -e "origin/main:$app/update.json" 2>/dev/null; then git show "origin/main:$app/update.json" > "$app/update.json"; fi
+          answer=$(sh .github/pruefen.sh "$app" "$out")
+          read -r version code <<< "$answer"
+          . "./$app/app.conf"
+          apk=$out/$DATEI-$version.apk
+          tag=$app-v$version
+          if gh release view "$tag" >/dev/null 2>&1; then echo "::error::$tag gibt es schon."; exit 1; fi
+          # Mit Datei angelegt bleibt es ein Entwurf, bis sie ganz hochgeladen ist.
+          gh release create "$tag" "$apk" --target "$(git rev-parse origin/main)" --title "$NAME $version" --notes-file "$app/neu/Neuerungen.md" --latest=false
+          # Erst jetzt erfahren die Apps davon.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp -r "$app/neu" "$RUNNER_TEMP/neu"
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -f -B eintragen origin/main
+            mkdir -p "$app/neu"; cp "$RUNNER_TEMP/neu/Neuerungen.md" "$app/neu/"
+            python3 .github/liste.py "$app" "$version" "$code" "$apk"
+            git add "$app/update.json" "$app/neu/Neuerungen.md" README.md
+            git commit -q -m "$NAME $version"
+            if git push -q origin HEAD:main; then break; fi
+            [ "$try" -lt 5 ] || { echo "::error::update.json ließ sich nicht eintragen."; exit 1; }
+            sleep $((try * 3))
+          done
+          # Der Branch mit den Stücken hat ausgedient, so bleibt das Repo klein.
+          git push -q origin --delete "$GITHUB_REF_NAME"

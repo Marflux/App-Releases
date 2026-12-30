@@ -1,1 +1,29 @@
 # Apps von Marflux
+
+Fertige Android-Apps zum Installieren.
+
+<!-- liste -->
+| App | Was sie macht | Version | Laden |
+|---|---|---|---|
+| **BG Studio** | Hintergrund entfernen und Fotos bearbeiten | kommt noch | |
+| **Konverto** | Dateien umwandeln, komprimieren und bearbeiten | kommt noch | |
+| **Loadify** | Videos, Bilder und Musik aus Social Media laden | kommt noch | |
+| **Lyra** | Live-Lyrics für Handy und Android Auto | kommt noch | |
+| **Omni Keyboard** | Handy als Tastatur und Maus für den PC | kommt noch | |
+| **ReTag** | Musik-Tags und Cover bearbeiten | kommt noch | |
+| **Sticker Maker** | Sticker für WhatsApp machen | kommt noch | |
+<!-- ende -->
+
+**Installieren:** APK laden, öffnen und „Installation aus dieser Quelle“ erlauben. Neue Versionen meldet jede App danach selbst.
+
+Alle Versionen stehen unter [Releases](https://github.com/Marflux/App-Releases/releases).
+
+<details>
+<summary>So ist das Repo aufgebaut</summary>
+
+- Jede App hat einen Ordner. `app.conf` nennt Paketname und Schlüssel-Fingerabdruck, `update.json` die neueste Version. Nur diese eine Datei fragt die App ab.
+- `tools/release.sh` im Repo der App lädt eine neue Version als Branch `neu/<app>` hoch, mit der APK in `<app>/neu/` (in Stücken, weil Git keine Dateien über 100 MB nimmt).
+- Der Workflow prüft Paketname, Version, Schlüssel und Prüfsumme (`.github/pruefen.sh`), legt das Release an, trägt es in `update.json` ein und löscht den Branch.
+- Hier liegen nur fertige Apps, kein Quellcode.
+
+</details>

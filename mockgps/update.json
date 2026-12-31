@@ -1,0 +1,13 @@
+{
+  "tag_name": "mockgps-v1.2.1",
+  "version_code": 5,
+  "body": "Die erste öffentliche Version von Mock GPS.\n\n- Standort simulieren: als Punkt, als Route (Gehen, Laufen, Rad, Auto, Flug) oder mit dem Joystick\n- Routen mit Pausen, Abfahrt und Ankunft nach Uhrzeit, Tempo unterwegs ändern\n- Karte mit Satellit und 3D, gespeicherte Orte und Verlauf mit Vorschaubildern\n- GPS prüfen, Genauigkeit testen, Kompass kalibrieren\n- Neu in 1.2.1: Dein echter Standort wird viel schneller gefunden, und Meldungen verdecken keine Knöpfe mehr\n\nAb Android 10, ohne Root.",
+  "assets": [
+    {
+      "name": "MockGPS-1.2.1.apk",
+      "size": 3787526,
+      "digest": "sha256:f64d7ad126f288815c16bde452f9bb22029e4a4fe33476eee9e0a8a1ab0a0d6b",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/mockgps-v1.2.1/MockGPS-1.2.1.apk"
+    }
+  ]
+}

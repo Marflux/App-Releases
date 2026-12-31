@@ -1,0 +1,13 @@
+{
+  "tag_name": "polykey-v1.14",
+  "version_code": 16,
+  "body": "- Erste öffentliche Version\n- 98 Sprachen gleichzeitig, mit Autokorrektur, Vorschlägen und Wischen\n- Zwischenablage mit Bildern, eigenen Kategorien, Überschriften und Pin-Nadel\n- Übersetzer direkt in der Tastatur, mit Aussprache bei fremden Schriften\n- Über 100 Schriftstile, GIFs, Diktieren und eine Screenshot-Taste\n- Aussehen, Größe und Löschtempo frei einstellbar\n- Komplette Sicherung: Einstellungen, Wörter und Zwischenablage in einer Datei\n- Neue Versionen meldet und installiert die App selbst",
+  "assets": [
+    {
+      "name": "Polykey-1.14.apk",
+      "size": 56057724,
+      "digest": "sha256:08effa2d4cff2db6b45b4248106edf4f727ab4226c24e27f6782aa7cb51790b6",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/polykey-v1.14/Polykey-1.14.apk"
+    }
+  ]
+}

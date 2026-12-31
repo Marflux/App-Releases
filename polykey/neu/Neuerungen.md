@@ -1,0 +1,8 @@
+- Erste öffentliche Version
+- 98 Sprachen gleichzeitig, mit Autokorrektur, Vorschlägen und Wischen
+- Zwischenablage mit Bildern, eigenen Kategorien, Überschriften und Pin-Nadel
+- Übersetzer direkt in der Tastatur, mit Aussprache bei fremden Schriften
+- Über 100 Schriftstile, GIFs, Diktieren und eine Screenshot-Taste
+- Aussehen, Größe und Löschtempo frei einstellbar
+- Komplette Sicherung: Einstellungen, Wörter und Zwischenablage in einer Datei
+- Neue Versionen meldet und installiert die App selbst

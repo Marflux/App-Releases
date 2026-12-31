@@ -5,6 +5,7 @@ Fertige Android-Apps zum Installieren.
 <!-- liste -->
 | App | Was sie macht | Version | Laden |
 |---|---|---|---|
+| **App Share** | Installierte Apps teilen, sichern und wiederherstellen | [1.0.1](https://github.com/Marflux/App-Releases/releases/tag/appshare-v1.0.1) | [APK (1 MB)](https://github.com/Marflux/App-Releases/releases/download/appshare-v1.0.1/AppShare-1.0.1.apk) |
 | **BG Studio** | Hintergrund entfernen und Fotos bearbeiten | [2.6.1](https://github.com/Marflux/App-Releases/releases/tag/remove-bg-v2.6.1) | [APK (73 MB)](https://github.com/Marflux/App-Releases/releases/download/remove-bg-v2.6.1/BGStudio-2.6.1.apk) |
 | **Kiki TV** | Fernsehen auf Handy und Android TV | [1.7.3](https://github.com/Marflux/App-Releases/releases/tag/kiki-tv-v1.7.3) | [APK (16 MB)](https://github.com/Marflux/App-Releases/releases/download/kiki-tv-v1.7.3/KikiTV-1.7.3.apk) |
 | **Konverto** | Dateien umwandeln, komprimieren und bearbeiten | [1.6.0](https://github.com/Marflux/App-Releases/releases/tag/konverto-v1.6.0) | [APK (111 MB)](https://github.com/Marflux/App-Releases/releases/download/konverto-v1.6.0/Konverto-1.6.0.apk) |

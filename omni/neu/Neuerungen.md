@@ -1,0 +1,3 @@
+- Neuer Paketname: Die App installiert sich neben der alten. Danach die alte Version (bis 2.4.0) deinstallieren
+- Tastatur, Shizuku und Erlaubnisse müssen einmal neu eingerichtet werden, eigene Kürzel kommen nicht mit
+- Sonst ist alles gleich, Updates kommen ab jetzt wieder von selbst

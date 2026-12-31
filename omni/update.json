@@ -1,0 +1,13 @@
+{
+  "tag_name": "omni-v2.5.0",
+  "version_code": 8,
+  "body": "- Neuer Paketname: Die App installiert sich neben der alten. Danach die alte Version (bis 2.4.0) deinstallieren\n- Tastatur, Shizuku und Erlaubnisse müssen einmal neu eingerichtet werden, eigene Kürzel kommen nicht mit\n- Sonst ist alles gleich, Updates kommen ab jetzt wieder von selbst",
+  "assets": [
+    {
+      "name": "OmniKeyboard-2.5.0.apk",
+      "size": 11854278,
+      "digest": "sha256:609c383f523b0666dc31c38b450e619cc030b9ad125f6cd98c4dc677b169c546",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/omni-v2.5.0/OmniKeyboard-2.5.0.apk"
+    }
+  ]
+}

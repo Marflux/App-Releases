@@ -1,2 +1,10 @@
-- Neue Versionen meldet Omni Keyboard jetzt selbst und installiert sie auf Wunsch direkt
-- „Nach Updates suchen“ in den Einstellungen ganz unten
+- Neue Seite „Kürzel“ mit 25 fertigen Tasten für Terminal, tmux, nano und VS Code
+- | ~ < > # ' + * jetzt direkt auf den Buchstaben mit AltGr, AltGr+Pfeil ist Pos1, Ende und Bild↑/↓
+- „#+=“ halten, Zeichen tippen, und die Buchstaben sind gleich wieder da
+- Android-Tastatur: Knopf zum Einfügen, und bei mehreren Zeilen im Terminal wird vorher gefragt
+- Schöner und besser lesbar: hellere Buchstabentasten, eingerastete Tasten klar markiert, getippte Taste wird groß gezeigt (abschaltbar)
+- Mac: Cmd statt Win und passende Kürzel
+- Eigene Texte können danach selbst Enter drücken, gelöschte Kürzel lassen sich zurückholen
+- Einrichtung zeigt Schritt für Schritt, was dran ist, „Sichtbar machen“ ist direkt erreichbar
+- TalkBack kann jede Taste einzeln vorlesen
+- Behoben: Strg blieb beim App-Wechsel eingerastet, Strg+^ schickte ein Leerzeichen mit, Strg+Pfeil wiederholt jetzt beim Halten

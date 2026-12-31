@@ -1,13 +1,13 @@
 {
-  "tag_name": "omni-keyboard-v2.3.0",
-  "version_code": 6,
-  "body": "- Neue Versionen meldet Omni Keyboard jetzt selbst und installiert sie auf Wunsch direkt\n- „Nach Updates suchen“ in den Einstellungen ganz unten",
+  "tag_name": "omni-keyboard-v2.4.0",
+  "version_code": 7,
+  "body": "- Neue Seite „Kürzel“ mit 25 fertigen Tasten für Terminal, tmux, nano und VS Code\n- | ~ < > # ' + * jetzt direkt auf den Buchstaben mit AltGr, AltGr+Pfeil ist Pos1, Ende und Bild↑/↓\n- „#+=“ halten, Zeichen tippen, und die Buchstaben sind gleich wieder da\n- Android-Tastatur: Knopf zum Einfügen, und bei mehreren Zeilen im Terminal wird vorher gefragt\n- Schöner und besser lesbar: hellere Buchstabentasten, eingerastete Tasten klar markiert, getippte Taste wird groß gezeigt (abschaltbar)\n- Mac: Cmd statt Win und passende Kürzel\n- Eigene Texte können danach selbst Enter drücken, gelöschte Kürzel lassen sich zurückholen\n- Einrichtung zeigt Schritt für Schritt, was dran ist, „Sichtbar machen“ ist direkt erreichbar\n- TalkBack kann jede Taste einzeln vorlesen\n- Behoben: Strg blieb beim App-Wechsel eingerastet, Strg+^ schickte ein Leerzeichen mit, Strg+Pfeil wiederholt jetzt beim Halten",
   "assets": [
     {
-      "name": "OmniKeyboard-2.3.0.apk",
-      "size": 11835891,
-      "digest": "sha256:7d63206640ce711524b298a1d5a9f05966ef455d2bce2c4bcfc24ce235f7d6fd",
-      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/omni-keyboard-v2.3.0/OmniKeyboard-2.3.0.apk"
+      "name": "OmniKeyboard-2.4.0.apk",
+      "size": 12069054,
+      "digest": "sha256:31a639f2d962df3aad251a40a1e491368db38901d8ffaa8e7455113bc458b7b8",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/omni-keyboard-v2.4.0/OmniKeyboard-2.4.0.apk"
     }
   ]
 }

@@ -1,1 +1,1 @@
-Updates kommen jetzt aus dem neuen gemeinsamen Repo. Sonst ist alles gleich.
+Kiki TV ist jetzt auch ein Browser: In der Leiste auf Google suchen oder jede Webadresse öffnen, in der Bibliothek über „Im Web suchen“. Webseiten lassen sich über das Menü speichern. Am Fernseher steuerst du sie mit einem Mauszeiger. mHubs laufen wie bisher.

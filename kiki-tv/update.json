@@ -1,13 +1,13 @@
 {
-  "tag_name": "kiki-tv-v1.7.3",
-  "version_code": 17,
-  "body": "Updates kommen jetzt aus dem neuen gemeinsamen Repo. Sonst ist alles gleich.",
+  "tag_name": "kiki-tv-v1.8",
+  "version_code": 18,
+  "body": "Kiki TV ist jetzt auch ein Browser: In der Leiste auf Google suchen oder jede Webadresse öffnen, in der Bibliothek über „Im Web suchen“. Webseiten lassen sich über das Menü speichern. Am Fernseher steuerst du sie mit einem Mauszeiger. mHubs laufen wie bisher.",
   "assets": [
     {
-      "name": "KikiTV-1.7.3.apk",
-      "size": 15756876,
-      "digest": "sha256:45fa47e70effb86079cf8f8d6074c41313c363b561741fc8950e2dbaee8069bc",
-      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/kiki-tv-v1.7.3/KikiTV-1.7.3.apk"
+      "name": "KikiTV-1.8.apk",
+      "size": 15761976,
+      "digest": "sha256:9de9ec749dc82a6b1ee94977402e27ed22812f3a8eb09b3adbb6b07ff4b5232d",
+      "browser_download_url": "https://github.com/Marflux/App-Releases/releases/download/kiki-tv-v1.8/KikiTV-1.8.apk"
     }
   ]
 }
